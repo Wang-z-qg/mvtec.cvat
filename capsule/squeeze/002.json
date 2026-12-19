@@ -1,0 +1,46 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "squeeze",
+      "points": [
+        [
+          176,
+          628
+        ],
+        [
+          455,
+          627
+        ],
+        [
+          460,
+          624
+        ],
+        [
+          361,
+          624
+        ],
+        [
+          289,
+          616
+        ],
+        [
+          258,
+          616
+        ],
+        [
+          204,
+          621
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/capsule/test/squeeze/002.png",
+  "imageData": null,
+  "imageHeight": 1000,
+  "imageWidth": 1000
+}

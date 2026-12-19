@@ -1,0 +1,62 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "scratch_head",
+      "points": [
+        [
+          894,
+          561
+        ],
+        [
+          876,
+          560
+        ],
+        [
+          858,
+          575
+        ],
+        [
+          853,
+          585
+        ],
+        [
+          851,
+          614
+        ],
+        [
+          855,
+          630
+        ],
+        [
+          859,
+          634
+        ],
+        [
+          876,
+          635
+        ],
+        [
+          888,
+          615
+        ],
+        [
+          900,
+          575
+        ],
+        [
+          898,
+          565
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/screw/test/scratch_head/011.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

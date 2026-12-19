@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "split_teeth",
+      "points": [
+        [
+          512,
+          672
+        ],
+        [
+          495,
+          687
+        ],
+        [
+          488,
+          764
+        ],
+        [
+          483,
+          785
+        ],
+        [
+          482,
+          832
+        ],
+        [
+          488,
+          852
+        ],
+        [
+          519,
+          866
+        ],
+        [
+          537,
+          858
+        ],
+        [
+          549,
+          837
+        ],
+        [
+          563,
+          762
+        ],
+        [
+          562,
+          716
+        ],
+        [
+          542,
+          677
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/zipper/test/split_teeth/008.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

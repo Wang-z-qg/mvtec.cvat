@@ -1,0 +1,58 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "crack",
+      "points": [
+        [
+          305,
+          555
+        ],
+        [
+          298,
+          567
+        ],
+        [
+          299,
+          582
+        ],
+        [
+          290,
+          594
+        ],
+        [
+          283,
+          622
+        ],
+        [
+          319,
+          633
+        ],
+        [
+          342,
+          635
+        ],
+        [
+          322,
+          605
+        ],
+        [
+          316,
+          588
+        ],
+        [
+          317,
+          557
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/crack/015.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

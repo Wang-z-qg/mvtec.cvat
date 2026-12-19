@@ -1,0 +1,110 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "defective",
+      "points": [
+        [
+          457,
+          555
+        ],
+        [
+          448,
+          559
+        ],
+        [
+          442,
+          568
+        ],
+        [
+          439,
+          583
+        ],
+        [
+          449,
+          599
+        ],
+        [
+          462,
+          604
+        ],
+        [
+          473,
+          605
+        ],
+        [
+          484,
+          601
+        ],
+        [
+          494,
+          581
+        ],
+        [
+          492,
+          567
+        ],
+        [
+          485,
+          558
+        ],
+        [
+          470,
+          554
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "defective",
+      "points": [
+        [
+          378,
+          552
+        ],
+        [
+          369,
+          563
+        ],
+        [
+          378,
+          588
+        ],
+        [
+          372,
+          603
+        ],
+        [
+          390,
+          608
+        ],
+        [
+          412,
+          587
+        ],
+        [
+          414,
+          569
+        ],
+        [
+          409,
+          559
+        ],
+        [
+          399,
+          553
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/toothbrush/test/defective/011.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

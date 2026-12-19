@@ -1,0 +1,134 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          588,
+          226
+        ],
+        [
+          572,
+          229
+        ],
+        [
+          565,
+          239
+        ],
+        [
+          580,
+          236
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          545,
+          225
+        ],
+        [
+          525,
+          227
+        ],
+        [
+          500,
+          245
+        ],
+        [
+          493,
+          253
+        ],
+        [
+          497,
+          261
+        ],
+        [
+          513,
+          270
+        ],
+        [
+          531,
+          252
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          561,
+          193
+        ],
+        [
+          533,
+          197
+        ],
+        [
+          531,
+          200
+        ],
+        [
+          523,
+          198
+        ],
+        [
+          507,
+          204
+        ],
+        [
+          540,
+          204
+        ],
+        [
+          553,
+          200
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          606,
+          185
+        ],
+        [
+          593,
+          186
+        ],
+        [
+          583,
+          198
+        ],
+        [
+          586,
+          204
+        ],
+        [
+          593,
+          203
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/grid/test/metal_contamination/007.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

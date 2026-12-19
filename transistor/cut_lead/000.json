@@ -1,0 +1,74 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "cut_lead",
+      "points": [
+        [
+          373,
+          797
+        ],
+        [
+          312,
+          785
+        ],
+        [
+          286,
+          823
+        ],
+        [
+          242,
+          864
+        ],
+        [
+          234,
+          890
+        ],
+        [
+          235,
+          904
+        ],
+        [
+          242,
+          922
+        ],
+        [
+          257,
+          934
+        ],
+        [
+          271,
+          940
+        ],
+        [
+          289,
+          939
+        ],
+        [
+          308,
+          929
+        ],
+        [
+          322,
+          911
+        ],
+        [
+          324,
+          879
+        ],
+        [
+          347,
+          848
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/transistor/test/cut_lead/000.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

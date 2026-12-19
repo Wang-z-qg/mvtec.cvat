@@ -1,0 +1,74 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "squeezed_teeth",
+      "points": [
+        [
+          503,
+          617
+        ],
+        [
+          481,
+          618
+        ],
+        [
+          451,
+          626
+        ],
+        [
+          439,
+          645
+        ],
+        [
+          438,
+          666
+        ],
+        [
+          432,
+          681
+        ],
+        [
+          431,
+          714
+        ],
+        [
+          442,
+          735
+        ],
+        [
+          483,
+          761
+        ],
+        [
+          529,
+          756
+        ],
+        [
+          556,
+          723
+        ],
+        [
+          560,
+          705
+        ],
+        [
+          561,
+          672
+        ],
+        [
+          547,
+          636
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/zipper/test/squeezed_teeth/009.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

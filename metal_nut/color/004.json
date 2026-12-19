@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          269,
+          277
+        ],
+        [
+          240,
+          289
+        ],
+        [
+          233,
+          301
+        ],
+        [
+          225,
+          304
+        ],
+        [
+          214,
+          316
+        ],
+        [
+          208,
+          350
+        ],
+        [
+          194,
+          375
+        ],
+        [
+          199,
+          387
+        ],
+        [
+          206,
+          386
+        ],
+        [
+          226,
+          357
+        ],
+        [
+          226,
+          340
+        ],
+        [
+          240,
+          312
+        ],
+        [
+          268,
+          288
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/metal_nut/test/color/004.png",
+  "imageData": null,
+  "imageHeight": 700,
+  "imageWidth": 700
+}

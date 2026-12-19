@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "cut",
+      "points": [
+        [
+          181,
+          322
+        ],
+        [
+          176,
+          326
+        ],
+        [
+          174,
+          342
+        ],
+        [
+          154,
+          402
+        ],
+        [
+          155,
+          411
+        ],
+        [
+          161,
+          419
+        ],
+        [
+          171,
+          415
+        ],
+        [
+          174,
+          405
+        ],
+        [
+          174,
+          392
+        ],
+        [
+          169,
+          387
+        ],
+        [
+          169,
+          377
+        ],
+        [
+          179,
+          349
+        ],
+        [
+          183,
+          324
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/leather/test/cut/002.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

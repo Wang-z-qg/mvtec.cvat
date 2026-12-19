@@ -1,0 +1,138 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "thread_side",
+      "points": [
+        [
+          339,
+          629
+        ],
+        [
+          331,
+          644
+        ],
+        [
+          347,
+          651
+        ],
+        [
+          345,
+          628
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "thread_side",
+      "points": [
+        [
+          429,
+          617
+        ],
+        [
+          411,
+          611
+        ],
+        [
+          409,
+          615
+        ],
+        [
+          415,
+          621
+        ],
+        [
+          410,
+          624
+        ],
+        [
+          387,
+          620
+        ],
+        [
+          380,
+          616
+        ],
+        [
+          357,
+          619
+        ],
+        [
+          348,
+          630
+        ],
+        [
+          392,
+          625
+        ],
+        [
+          410,
+          642
+        ],
+        [
+          415,
+          632
+        ],
+        [
+          427,
+          634
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "thread_side",
+      "points": [
+        [
+          675,
+          531
+        ],
+        [
+          667,
+          539
+        ],
+        [
+          667,
+          552
+        ],
+        [
+          680,
+          563
+        ],
+        [
+          689,
+          562
+        ],
+        [
+          694,
+          554
+        ],
+        [
+          695,
+          543
+        ],
+        [
+          692,
+          535
+        ],
+        [
+          684,
+          530
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/screw/test/thread_side/003.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

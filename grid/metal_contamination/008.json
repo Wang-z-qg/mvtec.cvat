@@ -1,0 +1,150 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          254,
+          257
+        ],
+        [
+          253,
+          266
+        ],
+        [
+          263,
+          281
+        ],
+        [
+          275,
+          279
+        ],
+        [
+          277,
+          300
+        ],
+        [
+          297,
+          288
+        ],
+        [
+          292,
+          274
+        ],
+        [
+          284,
+          266
+        ],
+        [
+          259,
+          256
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          284,
+          200
+        ],
+        [
+          267,
+          215
+        ],
+        [
+          261,
+          240
+        ],
+        [
+          291,
+          245
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          371,
+          221
+        ],
+        [
+          364,
+          211
+        ],
+        [
+          330,
+          193
+        ],
+        [
+          311,
+          212
+        ],
+        [
+          314,
+          245
+        ],
+        [
+          348,
+          215
+        ],
+        [
+          351,
+          217
+        ],
+        [
+          352,
+          230
+        ],
+        [
+          358,
+          230
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          343,
+          155
+        ],
+        [
+          337,
+          174
+        ],
+        [
+          371,
+          185
+        ],
+        [
+          367,
+          160
+        ],
+        [
+          362,
+          156
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/grid/test/metal_contamination/008.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

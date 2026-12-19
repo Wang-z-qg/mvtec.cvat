@@ -1,0 +1,54 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "poke_insulation",
+      "points": [
+        [
+          189,
+          316
+        ],
+        [
+          188,
+          335
+        ],
+        [
+          197,
+          344
+        ],
+        [
+          213,
+          344
+        ],
+        [
+          225,
+          348
+        ],
+        [
+          227,
+          346
+        ],
+        [
+          233,
+          314
+        ],
+        [
+          225,
+          308
+        ],
+        [
+          213,
+          306
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/cable/test/poke_insulation/002.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

@@ -1,0 +1,50 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "poke",
+      "points": [
+        [
+          710,
+          242
+        ],
+        [
+          680,
+          245
+        ],
+        [
+          668,
+          254
+        ],
+        [
+          664,
+          278
+        ],
+        [
+          678,
+          293
+        ],
+        [
+          699,
+          292
+        ],
+        [
+          714,
+          283
+        ],
+        [
+          719,
+          271
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/leather/test/poke/010.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

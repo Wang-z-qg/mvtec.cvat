@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "scratch",
+      "points": [
+        [
+          418,
+          214
+        ],
+        [
+          412,
+          208
+        ],
+        [
+          404,
+          206
+        ],
+        [
+          380,
+          209
+        ],
+        [
+          372,
+          215
+        ],
+        [
+          368,
+          224
+        ],
+        [
+          367,
+          236
+        ],
+        [
+          371,
+          245
+        ],
+        [
+          378,
+          249
+        ],
+        [
+          397,
+          252
+        ],
+        [
+          419,
+          244
+        ],
+        [
+          422,
+          226
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/scratch/019.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

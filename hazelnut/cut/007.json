@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "cut",
+      "points": [
+        [
+          743,
+          555
+        ],
+        [
+          736,
+          546
+        ],
+        [
+          678,
+          548
+        ],
+        [
+          631,
+          556
+        ],
+        [
+          498,
+          554
+        ],
+        [
+          482,
+          563
+        ],
+        [
+          482,
+          571
+        ],
+        [
+          501,
+          580
+        ],
+        [
+          570,
+          587
+        ],
+        [
+          593,
+          580
+        ],
+        [
+          684,
+          579
+        ],
+        [
+          738,
+          563
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/hazelnut/test/cut/007.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

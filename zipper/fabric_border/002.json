@@ -1,0 +1,78 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "fabric_border",
+      "points": [
+        [
+          98,
+          250
+        ],
+        [
+          99,
+          433
+        ],
+        [
+          111,
+          423
+        ],
+        [
+          111,
+          416
+        ],
+        [
+          123,
+          400
+        ],
+        [
+          122,
+          390
+        ],
+        [
+          132,
+          386
+        ],
+        [
+          133,
+          367
+        ],
+        [
+          121,
+          375
+        ],
+        [
+          116,
+          367
+        ],
+        [
+          119,
+          347
+        ],
+        [
+          116,
+          341
+        ],
+        [
+          115,
+          296
+        ],
+        [
+          109,
+          284
+        ],
+        [
+          105,
+          261
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/zipper/test/fabric_border/002.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

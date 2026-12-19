@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "squeeze",
+      "points": [
+        [
+          160,
+          372
+        ],
+        [
+          138,
+          384
+        ],
+        [
+          122,
+          398
+        ],
+        [
+          101,
+          429
+        ],
+        [
+          89,
+          475
+        ],
+        [
+          87,
+          509
+        ],
+        [
+          96,
+          526
+        ],
+        [
+          108,
+          540
+        ],
+        [
+          127,
+          519
+        ],
+        [
+          132,
+          505
+        ],
+        [
+          141,
+          453
+        ],
+        [
+          141,
+          410
+        ],
+        [
+          149,
+          384
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/capsule/test/squeeze/004.png",
+  "imageData": null,
+  "imageHeight": 1000,
+  "imageWidth": 1000
+}

@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "cut_outer_insulation",
+      "points": [
+        [
+          94,
+          326
+        ],
+        [
+          166,
+          358
+        ],
+        [
+          213,
+          370
+        ],
+        [
+          235,
+          384
+        ],
+        [
+          265,
+          394
+        ],
+        [
+          269,
+          381
+        ],
+        [
+          289,
+          377
+        ],
+        [
+          285,
+          351
+        ],
+        [
+          280,
+          344
+        ],
+        [
+          231,
+          298
+        ],
+        [
+          150,
+          242
+        ],
+        [
+          120,
+          276
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/cable/test/cut_outer_insulation/002.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

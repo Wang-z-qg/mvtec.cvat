@@ -1,0 +1,54 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          730,
+          707
+        ],
+        [
+          725,
+          716
+        ],
+        [
+          726,
+          767
+        ],
+        [
+          734,
+          798
+        ],
+        [
+          740,
+          805
+        ],
+        [
+          744,
+          755
+        ],
+        [
+          741,
+          737
+        ],
+        [
+          744,
+          731
+        ],
+        [
+          735,
+          710
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/leather/test/color/018.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

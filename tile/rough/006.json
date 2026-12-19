@@ -1,0 +1,54 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rough",
+      "points": [
+        [
+          839,
+          554
+        ],
+        [
+          773,
+          574
+        ],
+        [
+          740,
+          591
+        ],
+        [
+          668,
+          637
+        ],
+        [
+          632,
+          672
+        ],
+        [
+          607,
+          701
+        ],
+        [
+          588,
+          742
+        ],
+        [
+          563,
+          839
+        ],
+        [
+          839,
+          839
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/tile/test/rough/006.png",
+  "imageData": null,
+  "imageHeight": 840,
+  "imageWidth": 840
+}

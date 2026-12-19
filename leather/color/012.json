@@ -1,0 +1,130 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          651,
+          542
+        ],
+        [
+          650,
+          549
+        ],
+        [
+          656,
+          556
+        ],
+        [
+          649,
+          564
+        ],
+        [
+          671,
+          572
+        ],
+        [
+          675,
+          566
+        ],
+        [
+          675,
+          556
+        ],
+        [
+          682,
+          552
+        ],
+        [
+          683,
+          546
+        ],
+        [
+          668,
+          542
+        ],
+        [
+          665,
+          538
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          699,
+          519
+        ],
+        [
+          692,
+          527
+        ],
+        [
+          696,
+          553
+        ],
+        [
+          705,
+          562
+        ],
+        [
+          716,
+          561
+        ],
+        [
+          727,
+          549
+        ],
+        [
+          731,
+          532
+        ],
+        [
+          709,
+          520
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          727,
+          511
+        ],
+        [
+          726,
+          520
+        ],
+        [
+          747,
+          524
+        ],
+        [
+          748,
+          517
+        ],
+        [
+          743,
+          512
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/leather/test/color/012.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

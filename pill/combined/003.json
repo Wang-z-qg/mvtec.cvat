@@ -1,0 +1,182 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "combined",
+      "points": [
+        [
+          183,
+          481
+        ],
+        [
+          178,
+          485
+        ],
+        [
+          178,
+          493
+        ],
+        [
+          181,
+          495
+        ],
+        [
+          188,
+          492
+        ],
+        [
+          188,
+          487
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "combined",
+      "points": [
+        [
+          183,
+          457
+        ],
+        [
+          182,
+          469
+        ],
+        [
+          192,
+          471
+        ],
+        [
+          194,
+          462
+        ],
+        [
+          188,
+          457
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "combined",
+      "points": [
+        [
+          185,
+          439
+        ],
+        [
+          186,
+          445
+        ],
+        [
+          190,
+          448
+        ],
+        [
+          200,
+          448
+        ],
+        [
+          203,
+          445
+        ],
+        [
+          203,
+          438
+        ],
+        [
+          198,
+          435
+        ],
+        [
+          189,
+          435
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "combined",
+      "points": [
+        [
+          205,
+          415
+        ],
+        [
+          197,
+          426
+        ],
+        [
+          201,
+          433
+        ],
+        [
+          213,
+          438
+        ],
+        [
+          220,
+          423
+        ],
+        [
+          217,
+          416
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "combined",
+      "points": [
+        [
+          549,
+          335
+        ],
+        [
+          532,
+          352
+        ],
+        [
+          521,
+          392
+        ],
+        [
+          536,
+          419
+        ],
+        [
+          572,
+          427
+        ],
+        [
+          595,
+          417
+        ],
+        [
+          596,
+          388
+        ],
+        [
+          562,
+          336
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/combined/003.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

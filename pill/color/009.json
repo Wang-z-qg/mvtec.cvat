@@ -1,0 +1,42 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          579,
+          200
+        ],
+        [
+          571,
+          200
+        ],
+        [
+          562,
+          214
+        ],
+        [
+          564,
+          220
+        ],
+        [
+          573,
+          221
+        ],
+        [
+          581,
+          212
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/color/009.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

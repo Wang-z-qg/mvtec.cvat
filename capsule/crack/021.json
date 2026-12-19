@@ -1,0 +1,34 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "crack",
+      "points": [
+        [
+          477,
+          370
+        ],
+        [
+          495,
+          381
+        ],
+        [
+          510,
+          381
+        ],
+        [
+          508,
+          368
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/capsule/test/crack/021.png",
+  "imageData": null,
+  "imageHeight": 1000,
+  "imageWidth": 1000
+}

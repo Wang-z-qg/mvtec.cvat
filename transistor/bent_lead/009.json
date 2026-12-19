@@ -1,0 +1,102 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "bent_lead",
+      "points": [
+        [
+          259,
+          884
+        ],
+        [
+          230,
+          976
+        ],
+        [
+          236,
+          987
+        ],
+        [
+          268,
+          990
+        ],
+        [
+          286,
+          945
+        ],
+        [
+          298,
+          895
+        ],
+        [
+          279,
+          895
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "bent_lead",
+      "points": [
+        [
+          771,
+          883
+        ],
+        [
+          754,
+          891
+        ],
+        [
+          730,
+          890
+        ],
+        [
+          728,
+          894
+        ],
+        [
+          722,
+          955
+        ],
+        [
+          714,
+          986
+        ],
+        [
+          706,
+          999
+        ],
+        [
+          707,
+          1009
+        ],
+        [
+          715,
+          1015
+        ],
+        [
+          741,
+          1018
+        ],
+        [
+          746,
+          1016
+        ],
+        [
+          757,
+          973
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/transistor/test/bent_lead/009.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

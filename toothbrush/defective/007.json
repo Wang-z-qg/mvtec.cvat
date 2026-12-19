@@ -1,0 +1,134 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "defective",
+      "points": [
+        [
+          541,
+          910
+        ],
+        [
+          537,
+          914
+        ],
+        [
+          533,
+          936
+        ],
+        [
+          555,
+          941
+        ],
+        [
+          561,
+          932
+        ],
+        [
+          557,
+          927
+        ],
+        [
+          555,
+          915
+        ],
+        [
+          548,
+          910
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "defective",
+      "points": [
+        [
+          459,
+          843
+        ],
+        [
+          459,
+          851
+        ],
+        [
+          465,
+          861
+        ],
+        [
+          477,
+          859
+        ],
+        [
+          481,
+          850
+        ],
+        [
+          480,
+          843
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "defective",
+      "points": [
+        [
+          596,
+          589
+        ],
+        [
+          584,
+          593
+        ],
+        [
+          585,
+          620
+        ],
+        [
+          580,
+          625
+        ],
+        [
+          572,
+          622
+        ],
+        [
+          575,
+          636
+        ],
+        [
+          573,
+          641
+        ],
+        [
+          578,
+          645
+        ],
+        [
+          596,
+          645
+        ],
+        [
+          609,
+          624
+        ],
+        [
+          609,
+          599
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/toothbrush/test/defective/007.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

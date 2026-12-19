@@ -1,0 +1,74 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "scratch",
+      "points": [
+        [
+          850,
+          433
+        ],
+        [
+          748,
+          422
+        ],
+        [
+          687,
+          423
+        ],
+        [
+          610,
+          437
+        ],
+        [
+          568,
+          459
+        ],
+        [
+          572,
+          466
+        ],
+        [
+          601,
+          452
+        ],
+        [
+          620,
+          453
+        ],
+        [
+          628,
+          466
+        ],
+        [
+          710,
+          460
+        ],
+        [
+          805,
+          458
+        ],
+        [
+          814,
+          455
+        ],
+        [
+          815,
+          439
+        ],
+        [
+          848,
+          437
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/capsule/test/scratch/003.png",
+  "imageData": null,
+  "imageHeight": 1000,
+  "imageWidth": 1000
+}

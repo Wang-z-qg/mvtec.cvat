@@ -1,0 +1,58 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "bent",
+      "points": [
+        [
+          43,
+          393
+        ],
+        [
+          57,
+          442
+        ],
+        [
+          96,
+          501
+        ],
+        [
+          107,
+          512
+        ],
+        [
+          115,
+          502
+        ],
+        [
+          124,
+          474
+        ],
+        [
+          126,
+          436
+        ],
+        [
+          133,
+          403
+        ],
+        [
+          115,
+          390
+        ],
+        [
+          69,
+          397
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/metal_nut/test/bent/006.png",
+  "imageData": null,
+  "imageHeight": 700,
+  "imageWidth": 700
+}

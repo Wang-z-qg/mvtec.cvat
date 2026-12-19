@@ -1,0 +1,90 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "broken",
+      "points": [
+        [
+          374,
+          551
+        ],
+        [
+          375,
+          559
+        ],
+        [
+          413,
+          567
+        ],
+        [
+          435,
+          586
+        ],
+        [
+          438,
+          560
+        ],
+        [
+          418,
+          545
+        ],
+        [
+          391,
+          541
+        ],
+        [
+          388,
+          537
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "broken",
+      "points": [
+        [
+          32,
+          390
+        ],
+        [
+          19,
+          392
+        ],
+        [
+          1,
+          405
+        ],
+        [
+          0,
+          451
+        ],
+        [
+          10,
+          442
+        ],
+        [
+          13,
+          432
+        ],
+        [
+          24,
+          422
+        ],
+        [
+          32,
+          408
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/grid/test/broken/002.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

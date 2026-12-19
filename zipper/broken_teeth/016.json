@@ -1,0 +1,78 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "broken_teeth",
+      "points": [
+        [
+          489,
+          47
+        ],
+        [
+          482,
+          61
+        ],
+        [
+          484,
+          81
+        ],
+        [
+          500,
+          103
+        ],
+        [
+          517,
+          159
+        ],
+        [
+          549,
+          165
+        ],
+        [
+          582,
+          160
+        ],
+        [
+          604,
+          134
+        ],
+        [
+          612,
+          113
+        ],
+        [
+          591,
+          88
+        ],
+        [
+          559,
+          75
+        ],
+        [
+          546,
+          61
+        ],
+        [
+          540,
+          46
+        ],
+        [
+          515,
+          34
+        ],
+        [
+          509,
+          34
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/zipper/test/broken_teeth/016.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

@@ -1,0 +1,134 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "manipulated_front",
+      "points": [
+        [
+          457,
+          137
+        ],
+        [
+          457,
+          140
+        ],
+        [
+          463,
+          141
+        ],
+        [
+          463,
+          147
+        ],
+        [
+          465,
+          137
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "manipulated_front",
+      "points": [
+        [
+          445,
+          131
+        ],
+        [
+          425,
+          130
+        ],
+        [
+          415,
+          141
+        ],
+        [
+          419,
+          149
+        ],
+        [
+          432,
+          149
+        ],
+        [
+          447,
+          135
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "manipulated_front",
+      "points": [
+        [
+          410,
+          41
+        ],
+        [
+          399,
+          57
+        ],
+        [
+          398,
+          69
+        ],
+        [
+          379,
+          67
+        ],
+        [
+          376,
+          74
+        ],
+        [
+          377,
+          79
+        ],
+        [
+          394,
+          97
+        ],
+        [
+          391,
+          107
+        ],
+        [
+          397,
+          119
+        ],
+        [
+          400,
+          117
+        ],
+        [
+          400,
+          128
+        ],
+        [
+          431,
+          116
+        ],
+        [
+          442,
+          115
+        ],
+        [
+          428,
+          58
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/screw/test/manipulated_front/008.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

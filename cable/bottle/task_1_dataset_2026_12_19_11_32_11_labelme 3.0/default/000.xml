@@ -1,0 +1,12 @@
+<annotation>
+  <filename>000.png</filename>
+  <folder></folder>
+  <source>
+    <sourceImage></sourceImage>
+    <sourceAnnotation>Datumaro</sourceAnnotation>
+  </source>
+  <imagesize>
+    <nrows>900</nrows>
+    <ncols>900</ncols>
+  </imagesize>
+</annotation>

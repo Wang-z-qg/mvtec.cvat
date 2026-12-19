@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "fold",
+      "points": [
+        [
+          531,
+          5
+        ],
+        [
+          520,
+          9
+        ],
+        [
+          517,
+          22
+        ],
+        [
+          516,
+          46
+        ],
+        [
+          522,
+          129
+        ],
+        [
+          534,
+          168
+        ],
+        [
+          554,
+          179
+        ],
+        [
+          572,
+          150
+        ],
+        [
+          585,
+          112
+        ],
+        [
+          587,
+          90
+        ],
+        [
+          581,
+          70
+        ],
+        [
+          558,
+          20
+        ],
+        [
+          546,
+          7
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/leather/test/fold/013.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

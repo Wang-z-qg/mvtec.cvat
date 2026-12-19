@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "scratch_neck",
+      "points": [
+        [
+          657,
+          526
+        ],
+        [
+          651,
+          532
+        ],
+        [
+          645,
+          547
+        ],
+        [
+          647,
+          559
+        ],
+        [
+          658,
+          569
+        ],
+        [
+          680,
+          580
+        ],
+        [
+          695,
+          582
+        ],
+        [
+          704,
+          579
+        ],
+        [
+          710,
+          564
+        ],
+        [
+          706,
+          541
+        ],
+        [
+          690,
+          528
+        ],
+        [
+          674,
+          521
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/screw/test/scratch_neck/014.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

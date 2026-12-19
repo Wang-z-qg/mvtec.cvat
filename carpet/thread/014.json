@@ -1,0 +1,74 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "thread",
+      "points": [
+        [
+          235,
+          742
+        ],
+        [
+          231,
+          753
+        ],
+        [
+          233,
+          768
+        ],
+        [
+          281,
+          836
+        ],
+        [
+          290,
+          856
+        ],
+        [
+          307,
+          856
+        ],
+        [
+          329,
+          847
+        ],
+        [
+          331,
+          834
+        ],
+        [
+          289,
+          784
+        ],
+        [
+          284,
+          771
+        ],
+        [
+          274,
+          760
+        ],
+        [
+          274,
+          748
+        ],
+        [
+          268,
+          740
+        ],
+        [
+          248,
+          738
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/carpet/test/thread/014.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

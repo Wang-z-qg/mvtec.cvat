@@ -1,0 +1,78 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "thread_side",
+      "points": [
+        [
+          440,
+          661
+        ],
+        [
+          426,
+          701
+        ],
+        [
+          431,
+          700
+        ],
+        [
+          444,
+          705
+        ],
+        [
+          461,
+          704
+        ],
+        [
+          461,
+          694
+        ],
+        [
+          443,
+          672
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "thread_side",
+      "points": [
+        [
+          483,
+          603
+        ],
+        [
+          465,
+          609
+        ],
+        [
+          459,
+          616
+        ],
+        [
+          471,
+          640
+        ],
+        [
+          487,
+          635
+        ],
+        [
+          491,
+          627
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/screw/test/thread_side/013.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

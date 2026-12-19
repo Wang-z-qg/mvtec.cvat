@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          307,
+          589
+        ],
+        [
+          295,
+          588
+        ],
+        [
+          279,
+          598
+        ],
+        [
+          264,
+          602
+        ],
+        [
+          260,
+          609
+        ],
+        [
+          256,
+          641
+        ],
+        [
+          262,
+          662
+        ],
+        [
+          277,
+          671
+        ],
+        [
+          296,
+          671
+        ],
+        [
+          307,
+          666
+        ],
+        [
+          317,
+          658
+        ],
+        [
+          323,
+          646
+        ],
+        [
+          324,
+          616
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/carpet/test/color/018.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

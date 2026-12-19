@@ -1,0 +1,50 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          431,
+          563
+        ],
+        [
+          429,
+          571
+        ],
+        [
+          433,
+          596
+        ],
+        [
+          448,
+          614
+        ],
+        [
+          461,
+          647
+        ],
+        [
+          479,
+          647
+        ],
+        [
+          473,
+          625
+        ],
+        [
+          455,
+          583
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/carpet/test/metal_contamination/000.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

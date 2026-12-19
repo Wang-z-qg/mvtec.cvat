@@ -1,0 +1,122 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          676,
+          401
+        ],
+        [
+          671,
+          403
+        ],
+        [
+          668,
+          409
+        ],
+        [
+          671,
+          415
+        ],
+        [
+          679,
+          416
+        ],
+        [
+          683,
+          413
+        ],
+        [
+          684,
+          406
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          666,
+          379
+        ],
+        [
+          664,
+          388
+        ],
+        [
+          672,
+          390
+        ],
+        [
+          673,
+          380
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          658,
+          352
+        ],
+        [
+          651,
+          355
+        ],
+        [
+          651,
+          366
+        ],
+        [
+          662,
+          364
+        ],
+        [
+          664,
+          360
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          626,
+          342
+        ],
+        [
+          628,
+          347
+        ],
+        [
+          637,
+          346
+        ],
+        [
+          636,
+          340
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/color/012.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

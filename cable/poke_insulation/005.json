@@ -1,0 +1,218 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "poke_insulation",
+      "points": [
+        [
+          825,
+          479
+        ],
+        [
+          829,
+          489
+        ],
+        [
+          874,
+          489
+        ],
+        [
+          872,
+          466
+        ],
+        [
+          853,
+          460
+        ],
+        [
+          841,
+          461
+        ],
+        [
+          838,
+          469
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "poke_insulation",
+      "points": [
+        [
+          837,
+          404
+        ],
+        [
+          824,
+          401
+        ],
+        [
+          813,
+          407
+        ],
+        [
+          809,
+          406
+        ],
+        [
+          787,
+          417
+        ],
+        [
+          784,
+          428
+        ],
+        [
+          805,
+          434
+        ],
+        [
+          824,
+          432
+        ],
+        [
+          836,
+          426
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "poke_insulation",
+      "points": [
+        [
+          753,
+          380
+        ],
+        [
+          745,
+          372
+        ],
+        [
+          737,
+          371
+        ],
+        [
+          731,
+          378
+        ],
+        [
+          709,
+          378
+        ],
+        [
+          704,
+          381
+        ],
+        [
+          717,
+          404
+        ],
+        [
+          727,
+          402
+        ],
+        [
+          741,
+          407
+        ],
+        [
+          750,
+          403
+        ],
+        [
+          756,
+          395
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "poke_insulation",
+      "points": [
+        [
+          792,
+          335
+        ],
+        [
+          798,
+          345
+        ],
+        [
+          825,
+          362
+        ],
+        [
+          839,
+          363
+        ],
+        [
+          843,
+          339
+        ],
+        [
+          829,
+          328
+        ],
+        [
+          794,
+          332
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "poke_insulation",
+      "points": [
+        [
+          738,
+          263
+        ],
+        [
+          747,
+          275
+        ],
+        [
+          761,
+          281
+        ],
+        [
+          785,
+          277
+        ],
+        [
+          800,
+          267
+        ],
+        [
+          793,
+          253
+        ],
+        [
+          768,
+          242
+        ],
+        [
+          762,
+          242
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/cable/test/poke_insulation/005.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

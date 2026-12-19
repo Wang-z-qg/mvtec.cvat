@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "faulty_imprint",
+      "points": [
+        [
+          602,
+          474
+        ],
+        [
+          567,
+          476
+        ],
+        [
+          564,
+          504
+        ],
+        [
+          568,
+          515
+        ],
+        [
+          564,
+          526
+        ],
+        [
+          566,
+          540
+        ],
+        [
+          571,
+          545
+        ],
+        [
+          580,
+          548
+        ],
+        [
+          607,
+          545
+        ],
+        [
+          617,
+          529
+        ],
+        [
+          606,
+          505
+        ],
+        [
+          608,
+          492
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/capsule/test/faulty_imprint/021.png",
+  "imageData": null,
+  "imageHeight": 1000,
+  "imageWidth": 1000
+}

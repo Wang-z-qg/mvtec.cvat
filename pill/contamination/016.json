@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "contamination",
+      "points": [
+        [
+          300,
+          604
+        ],
+        [
+          314,
+          615
+        ],
+        [
+          334,
+          617
+        ],
+        [
+          354,
+          624
+        ],
+        [
+          430,
+          624
+        ],
+        [
+          446,
+          617
+        ],
+        [
+          445,
+          596
+        ],
+        [
+          438,
+          581
+        ],
+        [
+          415,
+          565
+        ],
+        [
+          413,
+          555
+        ],
+        [
+          399,
+          541
+        ],
+        [
+          338,
+          543
+        ],
+        [
+          304,
+          588
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/contamination/016.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

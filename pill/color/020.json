@@ -1,0 +1,158 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          381,
+          270
+        ],
+        [
+          379,
+          279
+        ],
+        [
+          392,
+          282
+        ],
+        [
+          396,
+          279
+        ],
+        [
+          397,
+          275
+        ],
+        [
+          392,
+          267
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          402,
+          260
+        ],
+        [
+          401,
+          269
+        ],
+        [
+          411,
+          272
+        ],
+        [
+          415,
+          266
+        ],
+        [
+          414,
+          261
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          367,
+          257
+        ],
+        [
+          364,
+          261
+        ],
+        [
+          365,
+          266
+        ],
+        [
+          373,
+          268
+        ],
+        [
+          374,
+          258
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          381,
+          245
+        ],
+        [
+          377,
+          253
+        ],
+        [
+          378,
+          261
+        ],
+        [
+          396,
+          261
+        ],
+        [
+          395,
+          250
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          405,
+          232
+        ],
+        [
+          399,
+          240
+        ],
+        [
+          400,
+          246
+        ],
+        [
+          406,
+          250
+        ],
+        [
+          417,
+          248
+        ],
+        [
+          416,
+          238
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/color/020.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

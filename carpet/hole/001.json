@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hole",
+      "points": [
+        [
+          236,
+          605
+        ],
+        [
+          209,
+          607
+        ],
+        [
+          198,
+          639
+        ],
+        [
+          197,
+          673
+        ],
+        [
+          202,
+          695
+        ],
+        [
+          211,
+          709
+        ],
+        [
+          228,
+          722
+        ],
+        [
+          243,
+          718
+        ],
+        [
+          251,
+          696
+        ],
+        [
+          278,
+          664
+        ],
+        [
+          278,
+          649
+        ],
+        [
+          271,
+          631
+        ],
+        [
+          253,
+          611
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/carpet/test/hole/001.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

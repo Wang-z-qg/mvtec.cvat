@@ -1,0 +1,106 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "color",
+      "points": [
+        [
+          323,
+          220
+        ],
+        [
+          319,
+          229
+        ],
+        [
+          320,
+          232
+        ],
+        [
+          327,
+          234
+        ],
+        [
+          332,
+          226
+        ],
+        [
+          330,
+          222
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          312,
+          207
+        ],
+        [
+          305,
+          208
+        ],
+        [
+          301,
+          213
+        ],
+        [
+          302,
+          224
+        ],
+        [
+          314,
+          224
+        ],
+        [
+          317,
+          221
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "color",
+      "points": [
+        [
+          289,
+          193
+        ],
+        [
+          285,
+          197
+        ],
+        [
+          285,
+          204
+        ],
+        [
+          293,
+          206
+        ],
+        [
+          296,
+          203
+        ],
+        [
+          296,
+          196
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/color/013.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

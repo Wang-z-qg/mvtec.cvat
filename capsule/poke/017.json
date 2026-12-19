@@ -1,0 +1,58 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "poke",
+      "points": [
+        [
+          854,
+          415
+        ],
+        [
+          855,
+          423
+        ],
+        [
+          861,
+          427
+        ],
+        [
+          862,
+          439
+        ],
+        [
+          870,
+          449
+        ],
+        [
+          882,
+          457
+        ],
+        [
+          894,
+          456
+        ],
+        [
+          897,
+          450
+        ],
+        [
+          894,
+          429
+        ],
+        [
+          875,
+          413
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/capsule/test/poke/017.png",
+  "imageData": null,
+  "imageHeight": 1000,
+  "imageWidth": 1000
+}

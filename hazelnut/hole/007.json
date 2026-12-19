@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hole",
+      "points": [
+        [
+          504,
+          472
+        ],
+        [
+          500,
+          483
+        ],
+        [
+          500,
+          499
+        ],
+        [
+          510,
+          512
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          531,
+          517
+        ],
+        [
+          539,
+          516
+        ],
+        [
+          551,
+          508
+        ],
+        [
+          555,
+          500
+        ],
+        [
+          555,
+          482
+        ],
+        [
+          544,
+          468
+        ],
+        [
+          522,
+          464
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/hazelnut/test/hole/007.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

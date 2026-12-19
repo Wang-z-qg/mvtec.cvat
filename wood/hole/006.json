@@ -1,0 +1,126 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "hole",
+      "points": [
+        [
+          318,
+          821
+        ],
+        [
+          311,
+          832
+        ],
+        [
+          314,
+          847
+        ],
+        [
+          339,
+          849
+        ],
+        [
+          346,
+          841
+        ],
+        [
+          344,
+          825
+        ],
+        [
+          329,
+          819
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "hole",
+      "points": [
+        [
+          755,
+          450
+        ],
+        [
+          744,
+          447
+        ],
+        [
+          730,
+          454
+        ],
+        [
+          732,
+          471
+        ],
+        [
+          736,
+          476
+        ],
+        [
+          752,
+          475
+        ],
+        [
+          760,
+          466
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    },
+    {
+      "label": "hole",
+      "points": [
+        [
+          207,
+          291
+        ],
+        [
+          190,
+          296
+        ],
+        [
+          182,
+          308
+        ],
+        [
+          192,
+          326
+        ],
+        [
+          201,
+          329
+        ],
+        [
+          209,
+          323
+        ],
+        [
+          216,
+          323
+        ],
+        [
+          224,
+          314
+        ],
+        [
+          218,
+          298
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/wood/test/hole/006.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

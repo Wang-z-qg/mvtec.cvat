@@ -1,0 +1,70 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "bent_lead",
+      "points": [
+        [
+          510,
+          751
+        ],
+        [
+          505,
+          759
+        ],
+        [
+          503,
+          887
+        ],
+        [
+          511,
+          890
+        ],
+        [
+          533,
+          888
+        ],
+        [
+          553,
+          873
+        ],
+        [
+          556,
+          861
+        ],
+        [
+          583,
+          885
+        ],
+        [
+          587,
+          885
+        ],
+        [
+          613,
+          856
+        ],
+        [
+          570,
+          814
+        ],
+        [
+          557,
+          795
+        ],
+        [
+          540,
+          742
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/transistor/test/bent_lead/003.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

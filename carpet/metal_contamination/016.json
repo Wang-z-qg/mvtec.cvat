@@ -1,0 +1,82 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "metal_contamination",
+      "points": [
+        [
+          275,
+          517
+        ],
+        [
+          297,
+          528
+        ],
+        [
+          320,
+          535
+        ],
+        [
+          300,
+          552
+        ],
+        [
+          301,
+          559
+        ],
+        [
+          309,
+          567
+        ],
+        [
+          337,
+          551
+        ],
+        [
+          352,
+          551
+        ],
+        [
+          378,
+          561
+        ],
+        [
+          395,
+          549
+        ],
+        [
+          359,
+          532
+        ],
+        [
+          358,
+          525
+        ],
+        [
+          347,
+          518
+        ],
+        [
+          320,
+          515
+        ],
+        [
+          295,
+          503
+        ],
+        [
+          285,
+          507
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/carpet/test/metal_contamination/016.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

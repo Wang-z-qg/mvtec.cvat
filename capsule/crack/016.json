@@ -1,0 +1,62 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "crack",
+      "points": [
+        [
+          746,
+          624
+        ],
+        [
+          751,
+          627
+        ],
+        [
+          766,
+          627
+        ],
+        [
+          782,
+          623
+        ],
+        [
+          805,
+          627
+        ],
+        [
+          829,
+          618
+        ],
+        [
+          832,
+          613
+        ],
+        [
+          831,
+          610
+        ],
+        [
+          811,
+          601
+        ],
+        [
+          755,
+          599
+        ],
+        [
+          747,
+          607
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/capsule/test/crack/016.png",
+  "imageData": null,
+  "imageHeight": 1000,
+  "imageWidth": 1000
+}

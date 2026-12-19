@@ -1,0 +1,62 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "manipulated_front",
+      "points": [
+        [
+          693,
+          882
+        ],
+        [
+          668,
+          909
+        ],
+        [
+          653,
+          912
+        ],
+        [
+          687,
+          969
+        ],
+        [
+          702,
+          979
+        ],
+        [
+          706,
+          961
+        ],
+        [
+          703,
+          947
+        ],
+        [
+          736,
+          944
+        ],
+        [
+          738,
+          939
+        ],
+        [
+          701,
+          910
+        ],
+        [
+          696,
+          901
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/screw/test/manipulated_front/005.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

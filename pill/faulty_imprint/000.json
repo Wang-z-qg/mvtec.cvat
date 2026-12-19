@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "faulty_imprint",
+      "points": [
+        [
+          492,
+          303
+        ],
+        [
+          471,
+          309
+        ],
+        [
+          450,
+          327
+        ],
+        [
+          452,
+          353
+        ],
+        [
+          460,
+          376
+        ],
+        [
+          474,
+          389
+        ],
+        [
+          503,
+          393
+        ],
+        [
+          527,
+          380
+        ],
+        [
+          531,
+          354
+        ],
+        [
+          517,
+          335
+        ],
+        [
+          523,
+          312
+        ],
+        [
+          510,
+          304
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/pill/test/faulty_imprint/000.png",
+  "imageData": null,
+  "imageHeight": 800,
+  "imageWidth": 800
+}

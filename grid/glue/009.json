@@ -1,0 +1,66 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "glue",
+      "points": [
+        [
+          789,
+          50
+        ],
+        [
+          752,
+          51
+        ],
+        [
+          741,
+          55
+        ],
+        [
+          734,
+          85
+        ],
+        [
+          734,
+          118
+        ],
+        [
+          740,
+          148
+        ],
+        [
+          752,
+          150
+        ],
+        [
+          785,
+          147
+        ],
+        [
+          799,
+          142
+        ],
+        [
+          807,
+          134
+        ],
+        [
+          807,
+          102
+        ],
+        [
+          796,
+          56
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/grid/test/glue/009.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

@@ -1,0 +1,78 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "fabric_interior",
+      "points": [
+        [
+          408,
+          622
+        ],
+        [
+          376,
+          622
+        ],
+        [
+          358,
+          647
+        ],
+        [
+          318,
+          669
+        ],
+        [
+          296,
+          675
+        ],
+        [
+          283,
+          687
+        ],
+        [
+          285,
+          705
+        ],
+        [
+          296,
+          716
+        ],
+        [
+          308,
+          737
+        ],
+        [
+          325,
+          744
+        ],
+        [
+          362,
+          747
+        ],
+        [
+          421,
+          709
+        ],
+        [
+          427,
+          688
+        ],
+        [
+          422,
+          671
+        ],
+        [
+          412,
+          656
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/zipper/test/fabric_interior/012.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}

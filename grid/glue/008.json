@@ -1,0 +1,42 @@
+{
+  "version": "5.0.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "glue",
+      "points": [
+        [
+          246,
+          28
+        ],
+        [
+          250,
+          33
+        ],
+        [
+          273,
+          38
+        ],
+        [
+          292,
+          47
+        ],
+        [
+          318,
+          0
+        ],
+        [
+          250,
+          0
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "C:/archive/grid/test/glue/008.png",
+  "imageData": null,
+  "imageHeight": 1024,
+  "imageWidth": 1024
+}
